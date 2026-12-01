@@ -1,10 +1,24 @@
 const publications = [
-
+    {
+        year: "2027",
+        title: "Automatic Hindi Dialect and Geographic Origin Identification Using Self-Supervised Speech Representation Learning",
+        authors: "Ashutosh Srivastava, Pratik Roy Chowdhuri, Deepu Vijayasenan, Shareef Babu Kalluri",
+        venue: "11th International Conference on Machine Learning and Soft Computing (ICMLSC 2027), Tokyo, Japan, January 29–31 (Accepted)",
+        link: ""
+    },
+    {
+        year: "2026",
+        title: "Parameter-Efficient Speaker Profiling using Mixture of Recursions",
+        authors: "Sai Shanmukh Habbar Kalle, Pratik Roy Chowdhuri, Deepu Vijayasenan, Shareef Babu Kalluri",
+        venue: "22nd International Conference on Natural Language Processing (ICON-2026), Gauhati University, Guwahati, Assam, India, December 20–23 (Accepted)",
+        link: ""
+    },
+    
     {
         year: "2026",
         title: "Benchmarking Speech Systems for Frontline Health Conversations: The DISPLACE-M Challenge",
         authors: "Dhanya E, Ankita Meena, Manas Nanivadekar, Noumida A, Victor Azad, Ashwini Nagaraj Shenoy, Pratik Roy Chowdhuri, Shobhit Banga, Vanshika Chhabra, Chitralekha Bhat, Kalluri, Shareef Babu, Srikanth Raj Chetupalli, Deepu Vijayasenan, Sriram Ganapathy",
-        venue: "arXiv preprint arXiv:2603.02813 (2026). Interspeech 2026.",
+        venue: "27th Interspeech 2024, Sydney, Australia, Sep 27- Oct 1, 2026",",
         link: "https://arxiv.org/abs/2603.02813"
     },
 
@@ -12,7 +26,7 @@ const publications = [
         year: "2026",
         title: "Fusion-based Deep Learning Approach for Estrus Detection for Low-Resource Animal audio Using Augmentation Techniques",
         authors: "Sugandha Sharma, Virender Kadyan, Shareef Babu Kalluri",
-        venue: "14th International Conference on Intelligent Systems and Embedded Design (ISED-2026) (Accepted)",
+        venue: "14th International Conference on Intelligent Systems and Embedded Design (ISED-2026), NIT Warangal,  18-20 Dec 2026, IEEE (Accepted)",
         link: ""
     },
 
