@@ -6,6 +6,7 @@ const publications = [
         venue: "11th International Conference on Machine Learning and Soft Computing (ICMLSC 2027), Tokyo, Japan, January 29–31 (Accepted)",
         link: ""
     },
+    
     {
         year: "2026",
         title: "Parameter-Efficient Speaker Profiling using Mixture of Recursions",
