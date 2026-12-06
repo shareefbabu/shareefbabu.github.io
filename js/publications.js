@@ -19,7 +19,7 @@ const publications = [
         year: "2026",
         title: "Benchmarking Speech Systems for Frontline Health Conversations: The DISPLACE-M Challenge",
         authors: "Dhanya E, Ankita Meena, Manas Nanivadekar, Noumida A, Victor Azad, Ashwini Nagaraj Shenoy, Pratik Roy Chowdhuri, Shobhit Banga, Vanshika Chhabra, Chitralekha Bhat, Kalluri, Shareef Babu, Srikanth Raj Chetupalli, Deepu Vijayasenan, Sriram Ganapathy",
-        venue: "27th Interspeech 2024, Sydney, Australia, Sep 27- Oct 1, 2026",
+        venue: "27th Interspeech 2024, Sydney, Australia, Sep 27- Oct 1, 2026, Pg No: 5521-5525",
         link: "https://www.isca-archive.org/interspeech_2026/e26_interspeech.pdf"
     },
 
