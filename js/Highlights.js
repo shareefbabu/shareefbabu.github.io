@@ -145,6 +145,20 @@ const volunteeringContent = `
        style="text-decoration: none; display: block;">
       NCC 2027
     </a>
+    
+      <a href="https://impactspeech.github.io/"
+       target="_blank"
+       class="reviewer-badge"
+       style="text-decoration: none; display: block;">
+      IMPACT-SPEECH (PC Member)
+    </a>
+
+    <a href="https://sjec-aisee.netlify.app/"
+       target="_blank"
+       class="reviewer-badge"
+       style="text-decoration: none; display: block;">
+      2027 International Conference on Artificial Intelligence, Smart Electronic & Energy Systems (AISEE 2027)
+    </a>
 
   </div>
 `;
