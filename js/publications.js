@@ -53,7 +53,7 @@ const publications = [
         year: "2026",
         title: "Deep Learning-Based Detection of Stroke-Induced Dysarthria Using Audio Spectrogram Representations",
         authors: "Shareef Babu Kalluri, Parth Joshi, Anu Yadav",
-        venue: "Second International Conference on Advances in Computer Science, Electrical, Electronics, and Communication Technologies, Bhimtal, Nainital, Uttarakhand, India, July 2–4, 2026",
+        venue: "Second International Conference on Advances in Computer Science, Electrical, Electronics, and Communication Technologies, Bhimtal, Nainital, Uttarakhand, India, July 2–4, 2026, Pg No: 788-793",
         link: "https://shareefbabu.github.io/docs/Dysarthria.pdf"
     },
 
