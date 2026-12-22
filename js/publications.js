@@ -6,6 +6,20 @@ const publications = [
         venue: "11th International Conference on Machine Learning and Soft Computing (ICMLSC 2027), Tokyo, Japan, January 29–31 (Accepted)",
         link: ""
     },
+    {
+    year: "2026",
+    title: "MobileNetFuse: Late Fusion of MobileNet1D and MobileNetV2 for Audio Classification in Low-Resource Dataset",
+    authors: "Sugandha Sharma, Virender Kadyan, Shareef Babu Kalluri, Samaksh Mittal",
+    venue: "Copyright Application (Approved by the IPR Screening Committee; forwarded for filing formalities)",
+    link: ""
+},
+    {
+    year: "2026",
+    title: "DeepFuse: Late Fusion of ResNet18 and MobileNetV2 for Audio Spectrogram Classification",
+    authors: "Sugandha Sharma, Virender Kadyan, Shareef Babu Kalluri, Samaksh Mittal",
+    venue: "Copyright Application (Approved by the IPR Screening Committee; forwarded for filing formalities)",
+    link: ""
+},
     
       {
         year: "2026",
