@@ -15,6 +15,22 @@ const teachingContent = `
 
   <tbody>
 
+<tr>
+      <td>
+        Assistant Professor at Manipal Institute of Technology
+        Bengaluru, MAHE Manipal, India
+      </td>
+
+      <td>
+        Jan 2027 – June 2027
+      </td>
+
+      <td>
+        Natural Language Processing, 
+        Database Systems
+      </td>
+    </tr>
+    
     <tr>
       <td>
         Assistant Professor at Manipal Institute of Technology
@@ -22,7 +38,7 @@ const teachingContent = `
       </td>
 
       <td>
-        June 2026 – Till Date
+        June 2026 – Dec 2026
       </td>
 
       <td>
@@ -246,7 +262,7 @@ const talksContent = `
 
 
 // ========================================
-// FDPs
+// FDPs /
 // ========================================
 
 const fdpContent = `
@@ -255,6 +271,26 @@ const fdpContent = `
 </h3>
 
 <ul class="u-align-left u-text u-text-default u-text-3 fdp-list">
+
+  <li>
+    <strong>
+      Advances in Artificial Intelligence and Data Science Transfer Learning Generative AI LLMs and Emerging Applications
+    </strong>,
+     successfully completed the AICTE Training and Learning (ATAL) Academy Faculty Development Programme (FDP) conducted at Gandhi Institute of Technology and Management (GITAM), Visakhapatnam, from 14–19 December 2026.
+  </li>
+
+    <li>
+    <strong>
+     Generative AI and Large Language Models using NVIDIA DGX Platforms
+    </strong>,
+    successfully completed the AICTE Training and Learning (ATAL) Academy Faculty Development Programme (FDP) conducted at Presidency University, Bengaluru, from 7–12 December 2026.
+  </li>
+  <li>
+  <strong>
+    OBE and Accreditation
+  </strong>,
+  successfully completed the NPTEL online certification course on Outcome-Based Education (OBE) and Accreditation.
+</li>
 
   <li>
     <strong>
