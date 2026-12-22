@@ -7,6 +7,14 @@ const publications = [
         link: ""
     },
     
+      {
+        year: "2026",
+        title: "Deep Learning Based Acoustic Decision Support System for Automated Estrus Detection in Water Buffaloes",
+        authors: "Sugandha Sharma, Virender Kadyan, Shareef Babu Kalluri",
+        venue: "International Journal of Mathematical, Engineering and Management Sciences (Accepted)",
+        link: ""
+    },
+    
     {
         year: "2026",
         title: "Parameter-Efficient Speaker Profiling using Mixture of Recursions",
@@ -39,16 +47,7 @@ const publications = [
         link: "https://shareefbabu.github.io/docs/Review_paper.pdf"
     },
 
-    {
-        year: "2026",
-        title: "Deep Learning Based Acoustic Decision Support System for Automated Estrus Detection in Water Buffaloes",
-        authors: "Sugandha Sharma, Virender Kadyan, Shareef Babu Kalluri",
-        venue: "Journal of Springer Nature Computer Science (Under review)",
-        link: ""
-    },
-
-
-
+  
     {
         year: "2026",
         title: "Deep Learning-Based Detection of Stroke-Induced Dysarthria Using Audio Spectrogram Representations",
