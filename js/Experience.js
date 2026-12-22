@@ -22,7 +22,7 @@ const teachingContent = `
       </td>
 
       <td>
-        Jan 2027 – June 2027
+        Jan 2027 – Till Date
       </td>
 
       <td>
