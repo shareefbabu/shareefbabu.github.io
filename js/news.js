@@ -1,4 +1,8 @@
 const newsItems = [
+           {
+        date: "December , 2026",
+        text: "Journal accepted in International Journal of Mathematical, Engineering and Management Sciences."
+    },
         {
         date: "November , 2026",
         text: "One Paper accepted at The 11th International Conference on Machine Learning and Soft Computing (ICMLSC 2027) will be held on January 29-31, 2027 in Tokyo, Japan."
@@ -14,7 +18,7 @@ const newsItems = [
     
     {
         date: "July, 2026",
-        text: "One Paper accepted at International Journal on Smart Sensing and Intelligent Systems."
+        text: "Journal accepted at International Journal on Smart Sensing and Intelligent Systems."
     },
     
     {
